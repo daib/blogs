@@ -2,6 +2,7 @@
 - [MemWeaver](https://github.com/daib/mem_weaver): Timeseries vector database with predictable memory usage was published for the first time! Still long way to go.
 - [SingleThread](https://github.com/daib/single_thread): Branching Thought — A Thinking Tool based on AI agents with memory is out.
 # Writings
+- [Software Engineering Needs to Become an R&D Discipline](writings/swe_rnd.md)
 - [Education Needs to Start With Why](writings/education_start_with_why.md)
 - [Active Data Structures](writings/active_data_structures.md)
 - [Snapshotting String Interning](writings/snapshotting_string_interning.md)
